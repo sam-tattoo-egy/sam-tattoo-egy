@@ -2,1550 +2,1664 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090B0B">
-
-  <title>SAM TATTOO EGY | Luxury Tattoo Studio Cairo</title>
-
-  <meta name="description" content="SAM TATTOO EGY — Professional tattoo artist and luxury tattoo studio in Lebanon Square, Mohandessin, Giza, Egypt. Explore original tattoo artwork and book your session.">
-
-  <meta name="keywords" content="SAM Tattoo Egy, Tattoo Cairo, Tattoo Egypt, Tattoo Artist Egypt, Luxury Tattoo Studio, Mohandessin Tattoo">
-
-  <meta property="og:title" content="SAM TATTOO EGY | Luxury Tattoo Studio Cairo">
-  <meta property="og:description" content="Where ancient Egyptian art meets modern tattoo craftsmanship.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sam-tattoo-egy.github.io/sam-tattoo-egy/">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --black: #090B0B;
-      --black2: #111311;
-      --gold: #C5A15B;
-      --gold-light: #E5CC91;
-      --gold-dark: #80602F;
-      --white: #F5F0E6;
-      --muted: #A69A83;
-      --line: rgba(197,161,91,.25);
-      --lapis: #173B4A;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      background: var(--black);
-      color: var(--white);
-      font-family: 'Montserrat', sans-serif;
-      overflow-x: hidden;
-    }
-
-    body, button, a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font: inherit;
-    }
-
-    ::selection {
-      background: var(--gold);
-      color: var(--black);
-    }
-
-    .container {
-      width: min(1180px, 90%);
-      margin: auto;
-    }
-
-    .gold {
-      color: var(--gold);
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      font-size: 10px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .section-title {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(30px, 5vw, 48px);
-      font-weight: 500;
-      line-height: 1.2;
-      letter-spacing: 1px;
-    }
-
-    .section-description {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2;
-      max-width: 620px;
-      margin-top: 18px;
-    }
-
-    .gold-line {
-      width: 65px;
-      height: 1px;
-      background: var(--gold);
-      margin: 25px 0;
-    }
-
-    /* HEADER */
-
-    .header {
-      position: fixed;
-      z-index: 100;
-      top: 0;
-      left: 0;
-      width: 100%;
-      background: rgba(9,11,11,.94);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(15px);
-    }
-
-    .nav {
-      min-height: 82px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 25px;
-    }
-
-    .brand {
-      font-family: 'Cinzel', serif;
-      color: var(--gold-light);
-      font-size: 22px;
-      font-weight: 600;
-      letter-spacing: 3px;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      display: block;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 8px;
-      letter-spacing: 5px;
-      color: var(--muted);
-      text-align: center;
-      margin-top: 4px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-    }
-
-    .nav-links a {
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--muted);
-      transition: .3s;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold-light);
-    }
-
-    .nav-book {
-      border: 1px solid var(--gold-dark);
-      padding: 12px 19px;
-      color: var(--gold-light) !important;
-    }
-
-    .nav-book:hover {
-      background: var(--gold);
-      color: var(--black) !important;
-    }
-
-    /* HERO */
-
-    .hero {
-      min-height: 100vh;
-      padding: 150px 0 90px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 75% 45%, rgba(23,59,74,.28), transparent 45%),
-        radial-gradient(ellipse at 15% 85%, rgba(197,161,91,.08), transparent 40%),
-        var(--black);
-    }
-
-    .hero::before {
-      content: "𓂀";
-      position: absolute;
-      right: 5%;
-      top: 20%;
-      font-size: clamp(180px, 32vw, 440px);
-      line-height: 1;
-      color: rgba(197,161,91,.045);
-      pointer-events: none;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 800px;
-    }
-
-    .hero-label {
-      color: var(--gold);
-      letter-spacing: 6px;
-      font-size: 10px;
-      margin-bottom: 30px;
-      text-transform: uppercase;
-    }
-
-    .hero h1 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(48px, 9vw, 105px);
-      line-height: 1.04;
-      font-weight: 500;
-      letter-spacing: 2px;
-    }
-
-    .hero h1 span {
-      display: block;
-      color: var(--gold);
-    }
-
-    .hero-subtitle {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2;
-      max-width: 490px;
-      margin-top: 30px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 38px;
-    }
-
-    .btn {
-      min-height: 49px;
-      padding: 0 25px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      transition: .3s;
-      cursor: pointer;
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: var(--black);
-      border: 1px solid var(--gold);
-    }
-
-    .btn-gold:hover {
-      background: var(--gold-light);
-      border-color: var(--gold-light);
-    }
-
-    .btn-outline {
-      border: 1px solid var(--gold-dark);
-      color: var(--gold-light);
-    }
-
-    .btn-outline:hover {
-      background: rgba(197,161,91,.1);
-    }
-
-    .hero-bottom {
-      position: absolute;
-      bottom: 35px;
-      left: 5%;
-      color: var(--muted);
-      font-size: 9px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
-
-    /* DECORATIVE STRIP */
-
-    .ornament-strip {
-      padding: 20px 10px;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      text-align: center;
-      color: var(--gold-dark);
-      font-family: 'Cinzel', serif;
-      font-size: 17px;
-      letter-spacing: 9px;
-      overflow: hidden;
-    }
-
-    /* GALLERY */
-
-    .gallery-section {
-      padding: 115px 0;
-      background: var(--black2);
-    }
-
-    .section-heading {
-      margin-bottom: 55px;
-    }
-
-    .gallery-grid {
-      columns: 3;
-      column-gap: 17px;
-    }
-
-    .gallery-item {
-      position: relative;
-      display: block;
-      width: 100%;
-      margin-bottom: 17px;
-      break-inside: avoid;
-      overflow: hidden;
-      cursor: zoom-in;
-      background: #171916;
-      border: 1px solid rgba(197,161,91,.12);
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: transform .65s ease, filter .5s ease;
-      filter: brightness(.91);
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.045);
-      filter: brightness(1.05);
-    }
-
-    .gallery-item::after {
-      content: "VIEW ARTWORK";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      padding: 18px 10px;
-      text-align: center;
-      color: var(--gold-light);
-      background: linear-gradient(transparent, rgba(0,0,0,.8));
-      font-size: 9px;
-      letter-spacing: 3px;
-      opacity: 0;
-      transition: .3s;
-    }
-
-    .gallery-item:hover::after {
-      opacity: 1;
-    }
-
-    .gallery-note {
-      margin-top: 35px;
-      color: var(--muted);
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-align: center;
-    }
-
-    /* ABOUT */
-
-    .about-section {
-      padding: 120px 0;
-      position: relative;
-      overflow: hidden;
-      background:
-        linear-gradient(110deg, rgba(23,59,74,.2), transparent 65%),
-        var(--black);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 70px;
-      align-items: center;
-    }
-
-    .about-symbol {
-      min-height: 390px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid var(--line);
-      background:
-        radial-gradient(circle, rgba(197,161,91,.1), transparent 65%),
-        #0c100f;
-      position: relative;
-    }
-
-    .about-symbol::before,
-    .about-symbol::after {
-      content: "";
-      position: absolute;
-      inset: 18px;
-      border: 1px solid rgba(197,161,91,.12);
-      pointer-events: none;
-    }
-
-    .about-eye {
-      font-size: clamp(110px, 18vw, 210px);
-      color: var(--gold);
-      opacity: .85;
-      font-family: serif;
-    }
-
-    .about-copy p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2.1;
-      margin-bottom: 18px;
-    }
-
-    .about-signature {
-      color: var(--gold-light);
-      font-family: 'Cinzel', serif;
-      letter-spacing: 3px;
-      font-size: 17px;
-      margin-top: 30px;
-    }
-
-    /* EXPERIENCE */
-
-    .experience-section {
-      padding: 110px 0;
-      background: var(--black2);
-    }
-
-    .experience-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 55px;
-    }
-
-    .experience-card {
-      min-height: 220px;
-      padding: 35px 27px;
-      border: 1px solid var(--line);
-      background: linear-gradient(145deg, rgba(197,161,91,.06), transparent);
-      transition: .3s;
-    }
-
-    .experience-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-5px);
-    }
-
-    .experience-number {
-      color: var(--gold);
-      font-family: 'Cinzel', serif;
-      font-size: 28px;
-      margin-bottom: 25px;
-    }
-
-    .experience-card h3 {
-      font-family: 'Cinzel', serif;
-      font-size: 17px;
-      font-weight: 500;
-      margin-bottom: 15px;
-      color: var(--gold-light);
-    }
-
-    .experience-card p {
-      font-size: 11px;
-      line-height: 2;
-      color: var(--muted);
-    }
-
-    /* BOOKING */
-
-    .booking-section {
-      padding: 120px 0;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at center, rgba(23,59,74,.3), transparent 65%),
-        var(--black);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .booking-content {
-      max-width: 700px;
-      margin: auto;
-    }
-
-    .booking-content .section-description {
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .booking-note {
-      color: var(--muted);
-      font-size: 10px;
-      line-height: 2;
-      margin-top: 25px;
-    }
-
-    /* CONTACT */
-
-    .contact-section {
-      padding: 110px 0;
-      background: var(--black2);
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      margin-top: 45px;
-    }
-
-    .contact-info {
-      border-top: 1px solid var(--line);
-    }
-
-    .contact-row {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .contact-row small {
-      display: block;
-      color: var(--gold);
-      font-size: 9px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-
-    .contact-row p,
-    .contact-row a {
-      color: var(--white);
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .contact-row a:hover {
-      color: var(--gold-light);
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-content: start;
-    }
-
-    .social-links a {
-      border: 1px solid var(--line);
-      color: var(--muted);
-      padding: 14px 18px;
-      font-size: 10px;
-      letter-spacing: 1px;
-      transition: .3s;
-    }
-
-    .social-links a:hover {
-      color: var(--gold-light);
-      border-color: var(--gold);
-      background: rgba(197,161,91,.06);
-    }
-
-    /* FOOTER */
-
-    .footer {
-      padding: 40px 0;
-      background: #070908;
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-brand {
-      color: var(--gold-light);
-      font-family: 'Cinzel', serif;
-      font-size: 15px;
-      letter-spacing: 3px;
-    }
-
-    .footer p {
-      color: var(--muted);
-      font-size: 9px;
-      letter-spacing: 1px;
-      line-height: 2;
-    }
-
-    /* WHATSAPP FLOATING BUTTON */
-
-    .whatsapp-float {
-      position: fixed;
-      z-index: 150;
-      right: 23px;
-      bottom: 23px;
-      width: 55px;
-      height: 55px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: #1c8f57;
-      color: white;
-      font-size: 23px;
-      box-shadow: 0 5px 25px rgba(0,0,0,.4);
-      transition: .3s;
-    }
-
-    .whatsapp-float:hover {
-      transform: scale(1.08);
-    }
-
-    /* LIGHTBOX */
-
-    .lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 300;
-      background: rgba(0,0,0,.96);
-      align-items: center;
-      justify-content: center;
-      padding: 65px 65px 80px;
-    }
-
-    .lightbox.active {
-      display: flex;
-    }
-
-    .lightbox img {
-      max-width: 100%;
-      max-height: 82vh;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      border: 1px solid var(--gold-dark);
-      box-shadow: 0 10px 60px rgba(0,0,0,.6);
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: 20px;
-      right: 25px;
-      width: 45px;
-      height: 45px;
-      border: 1px solid var(--gold-dark);
-      background: rgba(0,0,0,.5);
-      color: var(--gold-light);
-      font-size: 30px;
-      line-height: 1;
-      cursor: pointer;
-    }
-
-    .lightbox-controls {
-      position: absolute;
-      bottom: 22px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      align-items: center;
-      gap: 30px;
-    }
-
-    .lightbox-controls button {
-      width: 42px;
-      height: 42px;
-      border: 1px solid var(--gold-dark);
-      background: transparent;
-      color: var(--gold-light);
-      font-size: 26px;
-      cursor: pointer;
-      transition: .3s;
-    }
-
-    .lightbox-controls button:hover,
-    .lightbox-close:hover {
-      background: var(--gold);
-      color: var(--black);
-    }
-
-    #lightboxCounter {
-      min-width: 75px;
-      text-align: center;
-      color: var(--gold-light);
-      font-size: 11px;
-      letter-spacing: 3px;
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 800px) {
-      .nav {
-        min-height: 72px;
-      }
-
-      .brand {
-        font-size: 17px;
-      }
-
-      .nav-links {
-        gap: 13px;
-      }
-
-      .nav-links a {
-        font-size: 8px;
-        letter-spacing: 1px;
-      }
-
-      .nav-book {
-        padding: 10px;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-
-      .about-symbol {
-        min-height: 280px;
-      }
-
-      .experience-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .container {
-        width: 90%;
-      }
-
-      .nav {
-        gap: 8px;
-      }
-
-      .brand {
-        font-size: 14px;
-        letter-spacing: 1px;
-      }
-
-      .brand span {
-        font-size: 7px;
-        letter-spacing: 3px;
-      }
-
-      .nav-links {
-        gap: 10px;
-      }
-
-      .nav-links a {
-        font-size: 7px;
-      }
-
-      .nav-links a:nth-child(2),
-      .nav-links a:nth-child(3) {
-        display: none;
-      }
-
-      .nav-book {
-        padding: 9px;
-      }
-
-      .hero {
-        min-height: 90vh;
-        padding-top: 130px;
-      }
-
-      .hero h1 {
-        font-size: clamp(43px, 12vw, 65px);
-      }
-
-      .hero-label {
-        font-size: 8px;
-        letter-spacing: 4px;
-      }
-
-      .hero-subtitle {
-        font-size: 12px;
-      }
-
-      .hero-bottom {
-        font-size: 7px;
-      }
-
-      .gallery-section,
-      .about-section,
-      .experience-section,
-      .booking-section,
-      .contact-section {
-        padding: 80px 0;
-      }
-
-      .gallery-grid {
-        columns: 2;
-        column-gap: 9px;
-      }
-
-      .gallery-item {
-        margin-bottom: 9px;
-      }
-
-      .gallery-item::after {
-        display: none;
-      }
-
-      .experience-grid {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .experience-card {
-        min-height: auto;
-      }
-
-      .ornament-strip {
-        font-size: 12px;
-        letter-spacing: 5px;
-      }
-
-      .lightbox {
-        padding: 65px 12px 85px;
-      }
-
-      .lightbox img {
-        max-width: 100%;
-        max-height: 75vh;
-      }
-
-      .lightbox-close {
-        top: 12px;
-        right: 12px;
-      }
-
-      .lightbox-controls {
-        bottom: 17px;
-      }
-
-      .footer-content {
-        justify-content: center;
-        text-align: center;
-      }
-
-      .whatsapp-float {
-        width: 49px;
-        height: 49px;
-        right: 15px;
-        bottom: 15px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *, *::before, *::after {
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090B0B">
+
+<title>SAM TATTOO EGY | Luxury Tattoo Studio Cairo</title>
+<meta name="description" content="SAM TATTOO EGY - Professional tattoo artist in Cairo, Egypt. Explore original tattoo artwork, healed work, artist profile and book your tattoo session.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #090B0B;
+  --black2: #111311;
+  --gold: #C5A15B;
+  --gold-light: #E5CC91;
+  --gold-dark: #80602F;
+  --white: #F5F0E6;
+  --muted: #A69A83;
+  --line: rgba(197,161,91,.25);
+  --lapis: #173B4A;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+.section-heading h2 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 500;
+  color: var(--white);
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 15px auto 0;
+  font-size: 13px;
+}
+
+.gold-line {
+  width: 70px;
+  height: 1px;
+  background: var(--gold);
+  margin: 22px auto;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  background: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.btn-filled {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.btn-filled:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+}
+
+/* HEADER */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(9,11,11,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 22px;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+.logo span {
+  display: block;
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8px;
+  letter-spacing: 5px;
+  text-align: center;
+  margin-top: -4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold-light);
+}
+
+.nav-book {
+  border: 1px solid var(--gold);
+  padding: 10px 15px;
+  color: var(--gold-light) !important;
+}
+
+.menu-toggle {
+  display: none;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--gold);
+  padding: 8px 12px;
+  font-size: 20px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 130px 20px 80px;
+  background:
+    radial-gradient(ellipse at center, rgba(23,59,74,.25), transparent 55%),
+    linear-gradient(rgba(9,11,11,.65), rgba(9,11,11,.96)),
+    url("https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=2000&q=85") center/cover;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgba(197,161,91,.22);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 850px;
+}
+
+.hero-symbol {
+  color: var(--gold);
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.hero-kicker {
+  color: var(--gold-light);
+  letter-spacing: 7px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(55px, 12vw, 120px);
+  line-height: 1.1;
+  letter-spacing: 5px;
+  color: var(--white);
+  margin: 20px 0 5px;
+}
+
+.hero h2 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(20px, 4vw, 35px);
+  letter-spacing: 12px;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.hero-description {
+  color: #D1C8B8;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin: 28px auto 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--black2);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+  padding: 15px;
+  border: 1px solid var(--line);
+}
+
+.about-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.about-content h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+  background: var(--black);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  background: var(--black2);
+  border: 1px solid rgba(197,161,91,.15);
+  cursor: pointer;
+  aspect-ratio: 3 / 4;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s, filter .4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.07);
+  filter: brightness(.75);
+}
+
+.gallery-item::after {
+  content: "VIEW ARTWORK";
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--gold-light);
+  opacity: 0;
+  transition: .3s;
+}
+
+.gallery-item:hover::after {
+  opacity: 1;
+}
+
+/* ARTIST */
+
+.artist {
+  background:
+    linear-gradient(rgba(9,11,11,.94), rgba(9,11,11,.96)),
+    url("https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1800&q=80") center/cover;
+}
+
+.artist-box {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  padding: 55px;
+  border: 1px solid var(--line);
+  background: rgba(9,11,11,.65);
+}
+
+.artist-box h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 40px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.artist-box p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* HEALED WORK */
+
+.healed-section {
+  background: var(--black2);
+}
+
+.placeholder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.placeholder-card {
+  border: 1px solid var(--line);
+  padding: 35px 20px;
+  text-align: center;
+  background: rgba(197,161,91,.03);
+}
+
+.placeholder-card .symbol {
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.placeholder-card h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+  font-size: 17px;
+}
+
+.placeholder-card p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+/* REVIEWS */
+
+.reviews {
+  text-align: center;
+}
+
+.review-note {
+  border: 1px solid var(--line);
+  padding: 40px 25px;
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* VIDEOS */
+
+.videos {
+  background: var(--black2);
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.video-box {
+  aspect-ratio: 9 / 16;
+  background: #050606;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BOOKING */
+
+.booking {
+  background:
+    radial-gradient(ellipse at top, rgba(23,59,74,.2), transparent 65%),
+    var(--black);
+}
+
+.booking-form {
+  max-width: 850px;
+  margin: auto;
+  border: 1px solid var(--line);
+  padding: 40px;
+  background: rgba(255,255,255,.015);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  display: block;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 14px;
+  background: #111513;
+  border: 1px solid var(--line);
+  color: var(--white);
+  outline: none;
+  border-radius: 0;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--gold);
+}
+
+.form-group textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form-note {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 15px 0 25px;
+}
+
+/* CERTIFICATE */
+
+.certificate {
+  background: var(--black2);
+}
+
+.certificate-wrap {
+  max-width: 800px;
+  margin: auto;
+}
+
+.certificate-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.certificate-form input {
+  width: 100%;
+  padding: 13px;
+  color: var(--white);
+  background: var(--black);
+  border: 1px solid var(--line);
+}
+
+.certificate-preview {
+  background: #F5F0E6;
+  color: #17140E;
+  padding: 45px 25px;
+  text-align: center;
+  border: 8px double #B28A45;
+  outline: 1px solid #B28A45;
+  outline-offset: -17px;
+}
+
+.certificate-preview .cert-brand {
+  font-family: 'Cinzel', serif;
+  color: #8B682F;
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.certificate-preview h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  margin: 25px 0;
+}
+
+.certificate-preview p {
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.certificate-preview .cert-name {
+  font-family: 'Cinzel', serif;
+  font-size: 27px;
+  color: #8B682F;
+  border-bottom: 1px solid #B28A45;
+  display: inline-block;
+  padding: 8px 20px;
+  min-width: 200px;
+}
+
+.certificate-preview .cert-footer {
+  margin-top: 35px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* LOCATION */
+
+.location {
+  background: var(--black);
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.location-info {
+  border: 1px solid var(--line);
+  padding: 35px;
+}
+
+.location-info h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.location-info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: 0;
+  filter: grayscale(80%);
+}
+
+/* DEPOSIT & POLICIES */
+
+.deposit {
+  background: var(--black2);
+  text-align: center;
+}
+
+.deposit-amount {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+.deposit-methods {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 15px 0;
+}
+
+.policies {
+  background: var(--black);
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.policy-item {
+  padding: 22px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.policy-item strong {
+  color: var(--gold-light);
+  display: block;
+  margin-bottom: 7px;
+}
+
+/* SOCIAL & CONTACT */
+
+.social {
+  background: var(--black2);
+  text-align: center;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.social-links a {
+  border: 1px solid var(--line);
+  padding: 12px 18px;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 10px 0 25px;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 15px;
+  background: #050606;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+footer .footer-logo {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.4);
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0,0,0,.96);
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px 85px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 78vh;
+  object-fit: contain;
+  border: 1px solid var(--line);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  border: 0;
+  background: none;
+  color: var(--gold-light);
+  font-size: 40px;
+}
+
+.lightbox-controls {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  color: var(--gold-light);
+}
+
+.lightbox-controls button {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+}
+
+#lightboxCounter {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1050px) {
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media(max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: #090B0B;
+    border-bottom: 1px solid var(--line);
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .about-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .placeholder-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 550px) {
+  .section {
+    padding: 75px 0;
+  }
+
+  .hero {
+    min-height: 90vh;
+  }
+
+  .hero h2 {
+    letter-spacing: 7px;
+  }
+
+  .gallery-grid {
+    gap: 8px;
+  }
+
+  .form-grid,
+  .certificate-form,
+  .policy-grid,
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form {
+    padding: 22px 16px;
+  }
+
+  .artist-box {
+    padding: 35px 20px;
+  }
+
+  .certificate-preview {
+    padding: 40px 18px;
+  }
+
+  .certificate-preview h3 {
+    font-size: 21px;
+  }
+
+  .certificate-preview .cert-name {
+    font-size: 21px;
+  }
+
+  .lightbox {
+    padding: 50px 10px 80px;
+  }
+
+  .lightbox img {
+    max-width: 100%;
+    max-height: 75vh;
+  }
+}
+
+/* PRINT CERTIFICATE */
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #certificatePreview,
+  #certificatePreview * {
+    visibility: visible !important;
+  }
+
+  #certificatePreview {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    min-height: 95vh;
+    border: 8px double #B28A45;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <!-- HEADER -->
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">
+      SAM
+      <span>TATTOO EGY</span>
+    </a>
 
-  <header class="header">
-    <div class="container nav">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
 
-      <a href="#home" class="brand">
-        SAM TATTOO EGY
-        <span>CAIRO · EGYPT</span>
-      </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#artist">Artist</a></li>
+      <li><a href="#healed">Healed Work</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#certificate">Certificate</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact" class="nav-book">Book Now</a></li>
+    </ul>
+  </div>
+</header>
 
-      <nav class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a href="https://wa.me/201008007786" target="_blank" rel="noopener" class="nav-book">Book Now</a>
-      </nav>
+<main>
 
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-symbol">𓂀</div>
+    <p class="hero-kicker">Cairo · Egypt</p>
+    <h1>SAM</h1>
+    <h2>TATTOO EGY</h2>
+    <p class="hero-description">
+      ANCIENT SPIRIT · MODERN ART
+      <br>
+      WHERE ART BECOMES ETERNAL
+    </p>
+    <div class="hero-buttons">
+      <a href="#portfolio" class="btn btn-filled">Explore Artwork</a>
+      <a href="#booking" class="btn">Book Your Session</a>
     </div>
-  </header>
+  </div>
+</section>
 
-
-  <!-- HERO -->
-
-  <main>
-
-    <section class="hero" id="home">
-      <div class="container">
-
-        <div class="hero-content">
-
-          <div class="hero-label">
-            THE ART OF PERMANENCE
-          </div>
-
-          <h1>
-            SAM
-            <span>TATTOO EGY</span>
-          </h1>
-
-          <div class="gold-line"></div>
-
-          <p class="hero-subtitle">
-            Where ancient Egyptian inspiration meets modern tattoo artistry.
-            Every design tells a story. Every detail matters.
-            Every tattoo is personal.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#gallery" class="btn btn-gold">Explore Artwork</a>
-            <a href="https://wa.me/201008007786" target="_blank" rel="noopener" class="btn btn-outline">Book Your Session</a>
-          </div>
-
-        </div>
-
-      </div>
-
-      <div class="hero-bottom">
-        MOHANDESSIN · GIZA · EGYPT
-      </div>
-    </section>
-
-
-    <!-- ORNAMENT -->
-
-    <div class="ornament-strip">
-      𓂀 &nbsp; 𓆣 &nbsp; 𓋹 &nbsp; 𓃭 &nbsp; 𓂀
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=1000&q=85" alt="Tattoo art">
     </div>
 
-
-    <!-- GALLERY -->
-
-    <section class="gallery-section" id="gallery">
-      <div class="container">
-
-        <div class="section-heading">
-          <div class="eyebrow">THE ARTWORK COLLECTION</div>
-
-          <h2 class="section-title">
-            Selected <span class="gold">Works</span>
-          </h2>
-
-          <p class="section-description">
-            A collection of original tattoo artworks.
-            Explore the details, the precision and the craftsmanship
-            behind every piece.
-          </p>
-
-          <div class="gold-line"></div>
-        </div>
-
-
-        <div class="gallery-grid">
-
-          <div class="gallery-item">
-            <img src="assets/IMG_01%20Medium.jpeg" alt="SAM Tattoo Artwork 01" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_02%20Medium.jpeg" alt="SAM Tattoo Artwork 02" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_03%20Medium.jpeg" alt="SAM Tattoo Artwork 03" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_04%20Medium.jpeg" alt="SAM Tattoo Artwork 04" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_05%20Medium.jpeg" alt="SAM Tattoo Artwork 05" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_06%20Medium.jpeg" alt="SAM Tattoo Artwork 06" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_07%20Medium.jpeg" alt="SAM Tattoo Artwork 07" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_08%20Medium.jpeg" alt="SAM Tattoo Artwork 08" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_09%20Medium.jpeg" alt="SAM Tattoo Artwork 09" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_10%20Medium.jpeg" alt="SAM Tattoo Artwork 10" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_11%20Medium.jpeg" alt="SAM Tattoo Artwork 11" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_12%20Medium.jpeg" alt="SAM Tattoo Artwork 12" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_13%20Medium.jpeg" alt="SAM Tattoo Artwork 13" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_14%20Medium.jpeg" alt="SAM Tattoo Artwork 14" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_15%20Medium.jpeg" alt="SAM Tattoo Artwork 15" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_16%20Medium.jpeg" alt="SAM Tattoo Artwork 16" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_17%20Medium.jpeg" alt="SAM Tattoo Artwork 17" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_18%20Medium.jpeg" alt="SAM Tattoo Artwork 18" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_19%20Medium.jpeg" alt="SAM Tattoo Artwork 19" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_20%20Medium.jpeg" alt="SAM Tattoo Artwork 20" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_21%20Medium.jpeg" alt="SAM Tattoo Artwork 21" loading="lazy">
-          </div>
-
-          <div class="gallery-item">
-            <img src="assets/IMG_22%20Medium.jpeg" alt="SAM Tattoo Artwork 22" loading="lazy">
-          </div>
-
-        </div>
-
-        <p class="gallery-note">
-          22 ORIGINAL ARTWORKS · CLICK ANY IMAGE TO EXPLORE
-        </p>
-
-      </div>
-    </section>
-
-
-    <!-- ABOUT -->
-
-    <section class="about-section" id="about">
-      <div class="container about-grid">
-
-        <div class="about-symbol">
-          <div class="about-eye">𓂀</div>
-        </div>
-
-        <div class="about-copy">
-
-          <div class="eyebrow">BEHIND THE ART</div>
-
-          <h2 class="section-title">
-            More Than <span class="gold">Ink.</span>
-          </h2>
-
-          <div class="gold-line"></div>
-
-          <p>
-            At SAM TATTOO EGY, tattooing is more than a craft.
-            It is a form of personal expression, identity and art.
-          </p>
-
-          <p>
-            Inspired by the timeless legacy of ancient Egyptian
-            civilization and driven by contemporary artistic vision,
-            every design is approached with attention to detail,
-            creativity and precision.
-          </p>
-
-          <p>
-            From minimal fine-line pieces to bold and detailed
-            compositions, the goal is to create artwork that
-            feels truly personal.
-          </p>
-
-          <div class="about-signature">
-            SAM TATTOO EGY
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- EXPERIENCE -->
-
-    <section class="experience-section">
-      <div class="container">
-
-        <div class="section-heading">
-          <div class="eyebrow">THE EXPERIENCE</div>
-
-          <h2 class="section-title">
-            The Art of <span class="gold">Detail</span>
-          </h2>
-
-          <p class="section-description">
-            Every tattoo begins with an idea and becomes a
-            carefully crafted piece of personal art.
-          </p>
-        </div>
-
-        <div class="experience-grid">
-
-          <div class="experience-card">
-            <div class="experience-number">01</div>
-            <h3>Custom Designs</h3>
-            <p>
-              Original concepts developed around your ideas,
-              preferences and personal story.
-            </p>
-          </div>
-
-          <div class="experience-card">
-            <div class="experience-number">02</div>
-            <h3>Artistic Precision</h3>
-            <p>
-              Careful attention to composition, detail,
-              placement and execution.
-            </p>
-          </div>
-
-          <div class="experience-card">
-            <div class="experience-number">03</div>
-            <h3>Personal Experience</h3>
-            <p>
-              A dedicated appointment experience focused
-              on your design and tattoo session.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- BOOKING -->
-
-    <section class="booking-section">
-      <div class="container booking-content">
-
-        <div class="eyebrow">YOUR NEXT PIECE STARTS HERE</div>
-
-        <h2 class="section-title">
-          Make It <span class="gold">Permanent.</span>
-        </h2>
-
-        <p class="section-description">
-          Have an idea in mind?
-          Let's turn it into a piece of art.
-          Contact us to discuss your design and arrange your session.
-        </p>
-
-        <div class="gold-line" style="margin-left:auto;margin-right:auto;"></div>
-
-        <a href="https://wa.me/201008007786" target="_blank" rel="noopener" class="btn btn-gold">
-          Book Your Session
-        </a>
-
-        <p class="booking-note">
-          APPOINTMENT ONLY · OPEN 24 HOURS DAILY<br>
-          Sessions are scheduled by reservation.
-        </p>
-
-      </div>
-    </section>
-
-
-    <!-- CONTACT -->
-
-    <section class="contact-section" id="contact">
-      <div class="container">
-
-        <div class="eyebrow">FIND US</div>
-
-        <h2 class="section-title">
-          Contact <span class="gold">The Studio</span>
-        </h2>
-
-        <p class="section-description">
-          For bookings, inquiries and custom tattoo designs,
-          get in touch with SAM TATTOO EGY.
-        </p>
-
-        <div class="contact-grid">
-
-          <div class="contact-info">
-
-            <div class="contact-row">
-              <small>Studio Location</small>
-              <p>
-                9 El Gehad Street,<br>
-                Lebanon Square, Mohandessin,<br>
-                Giza, Egypt.
-              </p>
-            </div>
-
-            <div class="contact-row">
-              <small>WhatsApp / Booking</small>
-              <a href="https://wa.me/201008007786" target="_blank" rel="noopener">
-                +20 100 800 7786
-              </a>
-            </div>
-
-            <div class="contact-row">
-              <small>Working Hours</small>
-              <p>
-                Open 24 Hours · Daily<br>
-                By Appointment Only
-              </p>
-            </div>
-
-            <div class="contact-row">
-              <small>Location on Google Maps</small>
-              <a href="https://maps.app.goo.gl/LwkP1ysiJuohiWEj" target="_blank" rel="noopener">
-                Get Directions →
-              </a>
-            </div>
-
-          </div>
-
-
-          <div>
-            <div class="eyebrow">FOLLOW THE ART</div>
-
-            <div class="social-links">
-
-              <a href="https://www.instagram.com/sam_tattoo_egy/" target="_blank" rel="noopener">
-                Instagram ↗
-              </a>
-
-              <a href="https://www.facebook.com/share/19AeawxeCf/?mibextid=wwXIfr" target="_blank" rel="noopener">
-                Facebook ↗
-              </a>
-
-              <a href="https://www.tiktok.com/@sam_tattoo1" target="_blank" rel="noopener">
-                TikTok ↗
-              </a>
-
-              <a href="https://www.threads.com/@sam_tattoo_egy" target="_blank" rel="noopener">
-                Threads ↗
-              </a>
-
-              <a href="https://pin.it/4oGzZDQ1z" target="_blank" rel="noopener">
-                Pinterest ↗
-              </a>
-
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-
-  <footer class="footer">
-    <div class="container footer-content">
-
-      <div class="footer-brand">
-        SAM TATTOO EGY
-      </div>
-
+    <div class="about-content">
+      <p class="eyebrow">The Art & The Story</p>
+      <h2>More Than A Tattoo</h2>
+      <div class="gold-line" style="margin-left:0"></div>
       <p>
-        © <span id="currentYear"></span> SAM TATTOO EGY.
-        ALL RIGHTS RESERVED.
+        At SAM TATTOO EGY, every tattoo is a personal expression.
+        We believe that body art is more than ink on skin — it is identity,
+        creativity and a story that stays with you.
+      </p>
+      <p>
+        Inspired by ancient Egyptian heritage and contemporary tattoo art,
+        our work brings together meaningful designs, precision and individual style.
+      </p>
+      <p>
+        Every design deserves attention, care and a unique artistic vision.
+      </p>
+      <a href="#booking" class="btn">Start Your Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section gallery-section" id="portfolio">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Selected Artwork</p>
+      <h2>The Portfolio</h2>
+      <div class="gold-line"></div>
+      <p>A collection of original tattoo artwork created at SAM TATTOO EGY.</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gallery-item"><img src="assets/IMG_01%20Medium.jpeg" alt="SAM Tattoo Artwork 01" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_02%20Medium.jpeg" alt="SAM Tattoo Artwork 02" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_03%20Medium.jpeg" alt="SAM Tattoo Artwork 03" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_04%20Medium.jpeg" alt="SAM Tattoo Artwork 04" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_05%20Medium.jpeg" alt="SAM Tattoo Artwork 05" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_06%20Medium.jpeg" alt="SAM Tattoo Artwork 06" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_07%20Medium.jpeg" alt="SAM Tattoo Artwork 07" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_08%20Medium.jpeg" alt="SAM Tattoo Artwork 08" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_09%20Medium.jpeg" alt="SAM Tattoo Artwork 09" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_10%20Medium.jpeg" alt="SAM Tattoo Artwork 10" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_11%20Medium.jpeg" alt="SAM Tattoo Artwork 11" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_12%20Medium.jpeg" alt="SAM Tattoo Artwork 12" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_13%20Medium.jpeg" alt="SAM Tattoo Artwork 13" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_14%20Medium.jpeg" alt="SAM Tattoo Artwork 14" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_15%20Medium.jpeg" alt="SAM Tattoo Artwork 15" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_16%20Medium.jpeg" alt="SAM Tattoo Artwork 16" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_17%20Medium.jpeg" alt="SAM Tattoo Artwork 17" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_18%20Medium.jpeg" alt="SAM Tattoo Artwork 18" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_19%20Medium.jpeg" alt="SAM Tattoo Artwork 19" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_20%20Medium.jpeg" alt="SAM Tattoo Artwork 20" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_21%20Medium.jpeg" alt="SAM Tattoo Artwork 21" loading="lazy"></div>
+      <div class="gallery-item"><img src="assets/IMG_22%20Medium.jpeg" alt="SAM Tattoo Artwork 22" loading="lazy"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ARTIST -->
+<section class="section artist" id="artist">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Meet The Artist</p>
+      <h2>The Artist Behind The Ink</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="artist-box">
+      <h3>SAM</h3>
+      <p>
+        Tattoo artist and founder of SAM TATTOO EGY.
+        Focused on creating distinctive tattoo artwork with attention to detail,
+        artistic balance and personal meaning.
+      </p>
+      <br>
+      <p>
+        From bold blackwork to fine-line details and Egyptian-inspired concepts,
+        every project is approached as an individual piece of art.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- HEALED WORK -->
+<section class="section healed-section" id="healed">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">The Final Result</p>
+      <h2>Healed Work</h2>
+      <div class="gold-line"></div>
+      <p>Real healed tattoo results will be featured here.</p>
+    </div>
+
+    <div class="placeholder-grid">
+      <div class="placeholder-card">
+        <div class="symbol">𓂀</div>
+        <h3>Blackwork</h3>
+        <p>Healed blackwork portfolio coming soon.</p>
+      </div>
+
+      <div class="placeholder-card">
+        <div class="symbol">𓆣</div>
+        <h3>Fine Line</h3>
+        <p>Healed fine-line portfolio coming soon.</p>
+      </div>
+
+      <div class="placeholder-card">
+        <div class="symbol">𓋹</div>
+        <h3>Custom Designs</h3>
+        <p>More healed artwork coming soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Client Experience</p>
+      <h2>Reviews</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="review-note">
+      Client reviews and testimonials will be added here.
+      <br>
+      We believe real experiences speak louder than words.
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="section videos" id="videos">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Behind The Scenes</p>
+      <h2>Studio Videos</h2>
+      <div class="gold-line"></div>
+      <p>Watch the process, the details and the art behind every session.</p>
+    </div>
+
+    <div class="video-grid">
+      <div class="video-box">
+        <video controls playsinline preload="metadata">
+          <source src="assets/videos/reel-01.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="video-box">
+        <video controls playsinline preload="metadata">
+          <source src="assets/videos/reel-02.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="video-box">
+        <video controls playsinline preload="metadata">
+          <source src="assets/videos/reel-03.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section booking" id="booking">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Your Next Tattoo Starts Here</p>
+      <h2>Request A Session</h2>
+      <div class="gold-line"></div>
+      <p>Tell us about your idea and we'll get back to you on WhatsApp.</p>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="clientName">Full Name *</label>
+          <input id="clientName" type="text" placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="clientPhone">WhatsApp Number *</label>
+          <input id="clientPhone" type="tel" placeholder="+20..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="tattooStyle">Tattoo Style</label>
+          <select id="tattooStyle">
+            <option value="">Select style</option>
+            <option>Blackwork</option>
+            <option>Fine Line</option>
+            <option>Realism</option>
+            <option>Black & Grey</option>
+            <option>Egyptian / Pharaonic</option>
+            <option>Lettering</option>
+            <option>Custom Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="placement">Body Placement</label>
+          <input id="placement" type="text" placeholder="Arm, back, chest...">
+        </div>
+
+        <div class="form-group">
+          <label for="size">Approximate Size</label>
+          <input id="size" type="text" placeholder="For example: 10 × 15 cm">
+        </div>
+
+        <div class="form-group">
+          <label for="preferredDate">Preferred Date</label>
+          <input id="preferredDate" type="date">
+        </div>
+
+        <div class="form-group full">
+          <label for="tattooIdea">Tell Us About Your Idea *</label>
+          <textarea id="tattooIdea" placeholder="Describe your tattoo idea..." required></textarea>
+        </div>
+
+      </div>
+
+      <p class="form-note">
+        Please include a reference image when contacting us on WhatsApp, if available.
+        Submitting this form does not confirm a booking.
       </p>
 
-    </div>
-  </footer>
-
-
-  <!-- FLOATING WHATSAPP -->
-
-  <a
-    href="https://wa.me/201008007786"
-    class="whatsapp-float"
-    target="_blank"
-    rel="noopener"
-    aria-label="Contact SAM TATTOO EGY on WhatsApp"
-  >
-    ☎
-  </a>
-
-
-  <!-- LIGHTBOX -->
-
-  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Artwork image viewer">
-
-    <button
-      type="button"
-      class="lightbox-close"
-      id="lightboxClose"
-      aria-label="Close image"
-    >×</button>
-
-    <img
-      src=""
-      alt="Tattoo artwork preview"
-      id="lightboxImage"
-      draggable="false"
-    >
-
-    <div class="lightbox-controls">
-
-      <button
-        type="button"
-        id="lightboxPrev"
-        aria-label="Previous artwork"
-      >‹</button>
-
-      <span id="lightboxCounter">01 / 22</span>
-
-      <button
-        type="button"
-        id="lightboxNext"
-        aria-label="Next artwork"
-      >›</button>
-
-    </div>
-
+      <button type="submit" class="btn btn-filled">Send Booking Request</button>
+    </form>
   </div>
-
-
-  <!-- JAVASCRIPT -->
-
-  <script>
-    // CURRENT YEAR
-
-    document.getElementById('currentYear').textContent =
-      new Date().getFullYear();
-
-
-    // GALLERY LIGHTBOX
-
-    const galleryImages = Array.from(
-      document.querySelectorAll('.gallery-item img')
-    );
-
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImage = document.getElementById('lightboxImage');
-    const lightboxClose = document.getElementById('lightboxClose');
-    const lightboxPrev = document.getElementById('lightboxPrev');
-    const lightboxNext = document.getElementById('lightboxNext');
-    const lightboxCounter = document.getElementById('lightboxCounter');
-
-    let currentImageIndex = 0;
-
-
-    // SHOW IMAGE
-
-    function showLightboxImage(index) {
-
-      currentImageIndex =
-        (index + galleryImages.length) % galleryImages.length;
-
-      const image = galleryImages[currentImageIndex];
-
-      lightboxImage.src = image.src;
-      lightboxImage.alt = image.alt;
-
-      lightboxCounter.textContent =
-        String(currentImageIndex + 1).padStart(2, '0') +
-        ' / ' +
-        String(galleryImages.length).padStart(2, '0');
-
-    }
-
-
-    // OPEN LIGHTBOX
-
-    galleryImages.forEach((img, index) => {
-
-      img.addEventListener('click', () => {
-
-        showLightboxImage(index);
-
-        lightbox.classList.add('active');
-
-        document.body.style.overflow = 'hidden';
-
-      });
-
-    });
-
-
-    // CLOSE LIGHTBOX
-
-    function closeLightbox() {
-
-      lightbox.classList.remove('active');
-
-      lightboxImage.src = '';
-
-      document.body.style.overflow = '';
-
-    }
-
-
-    // PREVIOUS IMAGE
-
-    function showPreviousImage() {
-
-      showLightboxImage(currentImageIndex - 1);
-
-    }
-
-
-    // NEXT IMAGE
-
-    function showNextImage() {
-
-      showLightboxImage(currentImageIndex + 1);
-
-    }
-
-
-    // BUTTON EVENTS
-
-    lightboxClose.addEventListener('click', closeLightbox);
-
-    lightboxPrev.addEventListener('click', showPreviousImage);
-
-    lightboxNext.addEventListener('click', showNextImage);
-
-
-    // CLOSE WHEN CLICKING BACKGROUND
-
-    lightbox.addEventListener('click', event => {
-
-      if (event.target === lightbox) {
-
-        closeLightbox();
-
-      }
-
-    });
-
-
-    // KEYBOARD CONTROLS
-
-    document.addEventListener('keydown', event => {
-
-      if (!lightbox.classList.contains('active')) return;
-
-      if (event.key === 'Escape') {
-        closeLightbox();
-      }
-
-      if (event.key === 'ArrowLeft') {
-        showNextImage();
-      }
-
-      if (event.key === 'ArrowRight') {
-        showPreviousImage();
-      }
-
-    });
-
-
-    // MOBILE SWIPE
-
-    let touchStartX = 0;
-    let touchEndX = 0;
-
-    lightboxImage.addEventListener('touchstart', event => {
-
-      touchStartX = event.changedTouches[0].screenX;
-
-    }, { passive: true });
-
-
-    lightboxImage.addEventListener('touchend', event => {
-
-      touchEndX = event.changedTouches[0].screenX;
-
-      const distance = touchEndX - touchStartX;
-
-      if (Math.abs(distance) > 50) {
-
-        if (distance < 0) {
-
-          showNextImage();
-
-        } else {
-
-          showPreviousImage();
-
-        }
-
-      }
-
-    }, { passive: true });
-
-  </script>
+</section>
+
+<!-- CERTIFICATE -->
+<section class="section certificate" id="certificate">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">A Piece Of Art, A Lasting Memory</p>
+      <h2>Digital Tattoo Certificate</h2>
+      <div class="gold-line"></div>
+      <p>Create a personalized certificate for your tattoo experience.</p>
+    </div>
+
+    <div class="certificate-wrap">
+      <div class="certificate-form">
+        <input id="certClient" type="text" placeholder="Client Name">
+        <input id="certDesign" type="text" placeholder="Tattoo Design">
+        <input id="certDate" type="date">
+        <input id="certNumber" type="text" placeholder="Certificate Number">
+      </div>
+
+      <div class="certificate-preview" id="certificatePreview">
+        <div class="cert-brand">SAM TATTOO EGY</div>
+        <p>CAIRO · EGYPT</p>
+        <h3>CERTIFICATE OF AUTHENTICITY</h3>
+        <p>This certificate is proudly presented to</p>
+        <div class="cert-name" id="previewClient">Client Name</div>
+        <p>For a unique tattoo artwork titled</p>
+        <h3 id="previewDesign">Custom Tattoo Artwork</h3>
+        <p id="previewDate">Date: —</p>
+        <p id="previewNumber">Certificate No: —</p>
+        <div class="cert-footer">ANCIENT SPIRIT · MODERN ART</div>
+      </div>
+
+      <div style="text-align:center;margin-top:25px">
+        <button type="button" class="btn btn-filled" id="printCertificate">Print / Save PDF</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section location" id="location">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Visit Our Studio</p>
+      <h2>Studio Location</h2>
+      <div class="gold-line"></div>
+      <p>One destination for your next tattoo experience.</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="location-info">
+        <h3>SAM TATTOO EGY</h3>
+        <p><strong>Address</strong><br>
+        9 El-Gihad Street, Lebanon Square, Mohandessin, Giza, Egypt.</p>
+
+        <p><strong>Appointments</strong><br>
+        By appointment only.</p>
+
+        <p><strong>Studio Availability</strong><br>
+        24/7 by prior booking.</p>
+
+        <a class="btn btn-filled" href="https://maps.app.goo.gl/LwkP1ysiJuohiWEj6?g_st=ic" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+
+      <div class="location-map">
+        <iframe
+          src="https://www.google.com/maps?q=9%20El-Gihad%20Street%2C%20Lebanon%20Square%2C%20Mohandessin%2C%20Giza%2C%20Egypt&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="SAM TATTOO EGY Location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOSIT -->
+<section class="section deposit" id="deposit">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Secure Your Appointment</p>
+      <h2>Booking Deposit</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="deposit-amount">350 EGP</div>
+    <p class="deposit-methods">
+      Deposit payment methods: InstaPay · Bank Transfer · Vodafone Cash
+    </p>
+    <p class="form-note">
+      Please contact the studio before making any payment to receive the correct payment details.
+      The deposit is non-refundable if the client cancels the appointment.
+    </p>
+    <a href="https://wa.me/201008007786" target="_blank" rel="noopener" class="btn btn-filled">Contact For Booking</a>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section class="section policies" id="policies">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Before Your Session</p>
+      <h2>Studio Policies</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="policy-grid">
+      <div class="policy-item">
+        <strong>01 · Booking Deposit</strong>
+        A booking deposit is required to secure your appointment. It is non-refundable if you cancel.
+      </div>
+
+      <div class="policy-item">
+        <strong>02 · Companions</strong>
+        One companion is allowed during your session.
+      </div>
+
+      <div class="policy-item">
+        <strong>03 · Design Changes</strong>
+        Any design changes on the session day must be discussed and coordinated with the artist.
+      </div>
+
+      <div class="policy-item">
+        <strong>04 · Age Requirement</strong>
+        Clients must be 18 years or older.
+      </div>
+
+      <div class="policy-item">
+        <strong>05 · Appointments</strong>
+        Please arrive on time. Sessions are arranged by prior booking.
+      </div>
+
+      <div class="policy-item">
+        <strong>06 · Communication</strong>
+        Share your design idea and approximate size before confirming your appointment.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="section social" id="social">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Follow The Art</p>
+      <h2>Connect With Us</h2>
+      <div class="gold-line"></div>
+      <p>Follow SAM TATTOO EGY for new artwork, studio updates and behind-the-scenes content.</p>
+    </div>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/sam_tattoo_egy/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/share/19AeawxeCf/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@sam_tattoo1" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.threads.com/@sam_tattoo_egy" target="_blank" rel="noopener">Threads</a>
+      <a href="https://pin.it/4oGzZDQ1z" target="_blank" rel="noopener">Pinterest</a>
+      <a href="#" aria-label="YouTube coming soon">YouTube · Coming Soon</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Let's Create Something Unique</p>
+      <h2>Contact SAM</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <p>For bookings, inquiries and custom tattoo projects.</p>
+    <a href="https://wa.me/201008007786" target="_blank" rel="noopener" class="btn btn-filled">WhatsApp: +20 100 800 7786</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-logo">SAM TATTOO EGY</div>
+  <p>ANCIENT SPIRIT · MODERN ART</p>
+  <p>© <span id="currentYear"></span> SAM TATTOO EGY. All Rights Reserved.</p>
+  <p>Mohandessin · Giza · Cairo · Egypt</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/201008007786"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">✆</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Artwork preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+  <img src="" alt="Tattoo artwork preview" id="lightboxImage">
+  <div class="lightbox-controls">
+    <button type="button" id="lightboxPrev" aria-label="Previous artwork">‹</button>
+    <span id="lightboxCounter">01 / 22</span>
+    <button type="button" id="lightboxNext" aria-label="Next artwork">›</button>
+  </div>
+</div>
+
+<script>
+/* MOBILE MENU */
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  menuToggle.textContent = navLinks.classList.contains('open') ? '×' : '☰';
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.textContent = '☰';
+  });
+});
+
+/* GALLERY LIGHTBOX */
+
+const galleryImages = Array.from(
+  document.querySelectorAll('#galleryGrid .gallery-item img')
+);
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxClose = document.getElementById('lightboxClose');
+const lightboxPrev = document.getElementById('lightboxPrev');
+const lightboxNext = document.getElementById('lightboxNext');
+const lightboxCounter = document.getElementById('lightboxCounter');
+
+let currentImageIndex = 0;
+
+function updateLightbox() {
+  const image = galleryImages[currentImageIndex];
+
+  lightboxImage.src = image.src;
+  lightboxImage.alt = image.alt;
+
+  lightboxCounter.textContent =
+    String(currentImageIndex + 1).padStart(2, '0') +
+    ' / ' +
+    String(galleryImages.length).padStart(2, '0');
+}
+
+function openLightbox(index) {
+  currentImageIndex = index;
+  updateLightbox();
+  lightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  lightboxImage.src = '';
+  document.body.style.overflow = '';
+}
+
+function showNextImage() {
+  currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
+  updateLightbox();
+}
+
+function showPreviousImage() {
+  currentImageIndex =
+    (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+  updateLightbox();
+}
+
+galleryImages.forEach((image, index) => {
+  image.parentElement.addEventListener('click', () => openLightbox(index));
+});
+
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxNext.addEventListener('click', showNextImage);
+lightboxPrev.addEventListener('click', showPreviousImage);
+
+lightbox.addEventListener('click', event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', event => {
+  if (!lightbox.classList.contains('active')) return;
+
+  if (event.key === 'Escape') closeLightbox();
+  if (event.key === 'ArrowRight') showNextImage();
+  if (event.key === 'ArrowLeft') showPreviousImage();
+});
+
+/* MOBILE SWIPE */
+
+let touchStartX = 0;
+
+lightboxImage.addEventListener('touchstart', event => {
+  touchStartX = event.changedTouches[0].screenX;
+}, { passive: true });
+
+lightboxImage.addEventListener('touchend', event => {
+  const touchEndX = event.changedTouches[0].screenX;
+  const difference = touchEndX - touchStartX;
+
+  if (Math.abs(difference) < 45) return;
+
+  if (difference < 0) {
+    showNextImage();
+  } else {
+    showPreviousImage();
+  }
+}, { passive: true });
+
+/* BOOKING FORM */
+
+const bookingForm = document.getElementById('bookingForm');
+
+bookingForm.addEventListener('submit', event => {
+  event.preventDefault();
+
+  const name = document.getElementById('clientName').value.trim();
+  const phone = document.getElementById('clientPhone').value.trim();
+  const style = document.getElementById('tattooStyle').value;
+  const placement = document.getElementById('placement').value.trim();
+  const size = document.getElementById('size').value.trim();
+  const date = document.getElementById('preferredDate').value;
+  const idea = document.getElementById('tattooIdea').value.trim();
+
+  const message =
+`Hello SAM TATTOO EGY,
+I would like to request a tattoo session.
+
+Name: ${name}
+WhatsApp: ${phone}
+Tattoo Style: ${style || 'Not specified'}
+Placement: ${placement || 'Not specified'}
+Approximate Size: ${size || 'Not specified'}
+Preferred Date: ${date || 'Flexible'}
+
+Tattoo Idea:
+${idea}
+
+Please let me know about availability and booking details.`;
+
+  const whatsappURL =
+    'https://wa.me/201008007786?text=' + encodeURIComponent(message);
+
+  window.open(whatsappURL, '_blank', 'noopener');
+});
+
+/* CERTIFICATE PREVIEW */
+
+const certClient = document.getElementById('certClient');
+const certDesign = document.getElementById('certDesign');
+const certDate = document.getElementById('certDate');
+const certNumber = document.getElementById('certNumber');
+
+function updateCertificate() {
+  document.getElementById('previewClient').textContent =
+    certClient.value.trim() || 'Client Name';
+
+  document.getElementById('previewDesign').textContent =
+    certDesign.value.trim() || 'Custom Tattoo Artwork';
+
+  document.getElementById('previewDate').textContent =
+    'Date: ' + (certDate.value || '—');
+
+  document.getElementById('previewNumber').textContent =
+    'Certificate No: ' + (certNumber.value.trim() || '—');
+}
+
+[certClient, certDesign, certDate, certNumber].forEach(field => {
+  field.addEventListener('input', updateCertificate);
+  field.addEventListener('change', updateCertificate);
+});
+
+document.getElementById('printCertificate').addEventListener('click', () => {
+  updateCertificate();
+  window.print();
+});
+
+/* AUTOMATIC YEAR */
+
+document.getElementById('currentYear').textContent =
+  new Date().getFullYear();
+</script>
 
 </body>
 </html>
-
