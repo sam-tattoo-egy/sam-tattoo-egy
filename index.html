@@ -14,7 +14,63 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+  /* SAM PREMIUM LIGHTBOX */
+.lightbox {
+  background: rgba(3, 4, 3, .97);
+  backdrop-filter: blur(18px);
+  padding: 20px;
+  gap: 22px;
+}
+
+.lightbox img {
+  max-width: min(88vw, 1150px);
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid rgba(229, 204, 145, .65);
+  box-shadow: 0 20px 90px rgba(0,0,0,.8),
+              0 0 30px rgba(197,161,91,.08);
+  animation: artworkReveal .35s ease;
+}
+
+@keyframes artworkReveal {
+  from { opacity: 0; transform: scale(.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.lightbox-controls {
+  min-width: 190px;
+  padding: 9px 15px;
+  border: 1px solid rgba(197,161,91,.35);
+  background: rgba(17,19,17,.85);
+  border-radius: 40px;
+  gap: 25px;
+}
+
+.lightbox-controls button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 26px;
+}
+
+.lightbox-close {
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(9,11,11,.9);
+}
+
+@media(max-width:650px) {
+  .lightbox { padding: 12px; }
+  .lightbox img {
+    max-width: 94vw;
+    max-height: 76vh;
+  }
+  .lightbox-controls { margin-bottom: 12px; }
+}<style>
 :root {
   --black: #090B0B;
   --black2: #111311;
