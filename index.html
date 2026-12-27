@@ -12,7 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+  
+<style> 
   /* SAM PREMIUM LIGHTBOX */
 .lightbox {
   background: rgba(3, 4, 3, .97);
@@ -69,7 +70,8 @@
     max-height: 76vh;
   }
   .lightbox-controls { margin-bottom: 12px; }
-}<style>
+}
+  
 :root {
   --black: #090B0B;
   --black2: #111311;
@@ -1732,7 +1734,7 @@ header { box-shadow: 0 8px 35px rgba(0,0,0,.22); }
   <img src="" alt="Tattoo artwork preview" id="lightboxImage">
   <div class="lightbox-controls">
     <button type="button" id="lightboxPrev" aria-label="Previous artwork">‹</button>
-    <span id="lightboxCounter">01 / 12</span>
+<span id="lightboxCounter">01 / 22</span>
     <button type="button" id="lightboxNext" aria-label="Next artwork">›</button>
   </div>
 </div>
@@ -1815,7 +1817,9 @@ lightboxImage.addEventListener('touchend', event => {
       showPreviousImage();
     }
   }
-}, { passive: true });lightboxClose.addEventListener('click', closeLightbox);
+}, { passive: true });
+
+lightboxClose.addEventListener('click', closeLightbox);  
 lightboxPrev.addEventListener('click', showPreviousImage);
 lightboxNext.addEventListener('click', showNextImage);
 
@@ -1826,8 +1830,8 @@ lightbox.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (!lightbox.classList.contains('active')) return;
   if (event.key === 'Escape') closeLightbox();
-  if (event.key === 'ArrowLeft') showNextImage();
-  if (event.key === 'ArrowRight') showPreviousImage();
+  if (event.key === 'ArrowLeft') showPreviousImage();
+if (event.key === 'ArrowRight') showNextImage();
 });
 
 
@@ -1879,9 +1883,6 @@ document.getElementById('printCertificate').addEventListener('click', () => {
 document.getElementById('year').textContent = new Date().getFullYear();
 
 </script>
-
-</body>
-</html>
 
 </body>
 </html>
