@@ -1797,7 +1797,26 @@ function closeLightbox() {
 function showPreviousImage() { showLightboxImage(currentImageIndex - 1); }
 function showNextImage() { showLightboxImage(currentImageIndex + 1); }
 
-lightboxClose.addEventListener('click', closeLightbox);
+  // MOBILE TOUCH SWIPE
+let touchStartX = 0;
+let touchEndX = 0;
+
+lightboxImage.addEventListener('touchstart', event => {
+  touchStartX = event.changedTouches[0].screenX;
+}, { passive: true });
+
+lightboxImage.addEventListener('touchend', event => {
+  touchEndX = event.changedTouches[0].screenX;
+  const distance = touchEndX - touchStartX;
+
+  if (Math.abs(distance) > 50) {
+    if (distance < 0) {
+      showNextImage();
+    } else {
+      showPreviousImage();
+    }
+  }
+}, { passive: true });lightboxClose.addEventListener('click', closeLightbox);
 lightboxPrev.addEventListener('click', showPreviousImage);
 lightboxNext.addEventListener('click', showNextImage);
 
