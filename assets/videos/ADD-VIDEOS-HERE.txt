@@ -1,0 +1,5 @@
+Add your own MP4 videos here using these exact filenames:
+reel-01.mp4
+reel-02.mp4
+reel-03.mp4
+The website already references assets/videos/ for these files.
