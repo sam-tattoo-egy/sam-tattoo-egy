@@ -1149,12 +1149,43 @@ header { box-shadow: 0 8px 35px rgba(0,0,0,.22); }
  .new-section{padding:75px 0}
  .certificate-paper{padding:34px 20px}
 }
-@media print{
- body *{visibility:hidden!important}
- #certificatePrint,#certificatePrint *{visibility:visible!important}
- #certificatePrint{position:absolute;left:0;top:0;width:100%;margin:0;padding:35px}
- .certificate-paper{print-color-adjust:exact;-webkit-print-color-adjust:exact}
- .certificate-actions,.certificate-form,.no-print{display:none!important}
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #certificatePrint,
+  #certificatePrint * {
+    visibility: visible !important;
+  }
+
+  #certificatePrint {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+  }
+
+  .certificate-paper {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    break-inside: avoid;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .certificate-actions,
+  .certificate-form,
+  .no-print {
+    display: none !important;
+  }
 }
 
 </style>
@@ -1831,16 +1862,19 @@ document.addEventListener('keydown', event => {
   if (!lightbox.classList.contains('active')) return;
   if (event.key === 'Escape') closeLightbox();
   if (event.key === 'ArrowLeft') showPreviousImage();
-if (event.key === 'ArrowRight') showNextImage();
+  if (event.key === 'ArrowRight') showNextImage();
 });
 
 
 
 // BOOKING REQUEST -> WHATSAPP
 const bookingRequestForm = document.getElementById('bookingRequestForm');
+
 bookingRequestForm.addEventListener('submit', function(event) {
   event.preventDefault();
+
   const data = new FormData(bookingRequestForm);
+
   const fields = [
     'Hello SAM TATTOO EGY, I would like to request a tattoo appointment.',
     'Name: ' + (data.get('name') || ''),
@@ -1852,7 +1886,14 @@ bookingRequestForm.addEventListener('submit', function(event) {
     'Idea / details: ' + (data.get('details') || 'Will discuss on WhatsApp'),
     'Please let me know availability and next steps.'
   ];
-  window.open('https://wa.me/201008007786?text=' + encodeURIComponent(fields.join('\n')), '_blank', 'noopener');
+
+  const whatsappURL = 'https://wa.me/201008007786?text=' + encodeURIComponent(fields.join('\n'));
+
+  const whatsappTab = window.open(whatsappURL, '_blank');
+
+  if (!whatsappTab) {
+    window.location.href = whatsappURL;
+  }
 });
 
 // DIGITAL CERTIFICATE PREVIEW
