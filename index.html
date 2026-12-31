@@ -1938,5 +1938,87 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 </script>
 
+
+<!-- SAM TATTOO EGY - OFFICIAL SOUND -->
+<div id="samMusicPlayer">
+  <audio id="samSignatureAudio" preload="none">
+    <source src="assets/sam-signature.m4a" type="audio/mp4">
+  </audio>
+
+  <button id="samMusicToggle" aria-label="Play studio music">
+    <span id="samMusicIcon">▶</span>
+    <span id="samMusicText">SAM SIGNATURE</span>
+  </button>
+</div>
+
+<style>
+#samMusicPlayer {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 9999;
+}
+
+#samMusicToggle {
+  background: #090B0B;
+  color: #E5CC91;
+  border: 1px solid #C5A15B;
+  border-radius: 40px;
+  padding: 13px 19px;
+  font-family: Montserrat, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 20px #0008;
+}
+
+#samMusicIcon {
+  font-size: 13px;
+}
+
+#samMusicToggle:hover {
+  background: #C5A15B;
+  color: #090B0B;
+}
+
+@media (max-width: 600px) {
+  #samMusicPlayer {
+    bottom: 16px;
+    left: 16px;
+  }
+}
+</style>
+
+<script>
+const samAudio = document.getElementById('samSignatureAudio');
+const samToggle = document.getElementById('samMusicToggle');
+const samIcon = document.getElementById('samMusicIcon');
+const samText = document.getElementById('samMusicText');
+
+samToggle.addEventListener('click', async () => {
+  if (samAudio.paused) {
+    try {
+      await samAudio.play();
+      samIcon.textContent = 'Ⅱ';
+      samText.textContent = 'PAUSE MUSIC';
+    } catch (error) {
+      samText.textContent = 'TRY AGAIN';
+    }
+  } else {
+    samAudio.pause();
+    samIcon.textContent = '▶';
+    samText.textContent = 'SAM SIGNATURE';
+  }
+});
+
+samAudio.addEventListener('ended', () => {
+  samIcon.textContent = '▶';
+  samText.textContent = 'SAM SIGNATURE';
+});
+</script>
+
 </body>
 </html>
